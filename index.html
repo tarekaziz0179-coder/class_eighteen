@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Class 18</title>
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+  <div class="delete-card">
+    <div class="logo-box">
+      <img src="assets/Logo.png" alt="Alpha Logo">
+    </div>
+
+    <h1 class="target-heading" id="deleteAlpha">Project Alpha - 2026</h1>
+    <p class="subtitle" id="deleteSubtitle">
+      This action cannot be undone. Confirm by typing <strong>Delete</strong> below.
+    </p>
+
+    <form class="delete-form">
+      <div class="form-group">
+        <input 
+        id="deleteInput"
+          type="text" 
+          class="confirm-input" 
+          placeholder='Please type "Delete" to delete'
+          pattern="Delete"
+          required
+          autocomplete="off"
+        >
+      </div>
+      <button id="deleteBtn" type="submit" class="delete-btn">Delete Item</button>
+    </form>
+  </div>
+
+
+
+  <script src="JS/script.js"></script>
+</body>
+</html>
